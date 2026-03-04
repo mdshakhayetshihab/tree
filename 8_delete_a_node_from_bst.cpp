@@ -1,4 +1,4 @@
-//4_delete_a_node_from_bst
+//8_delete_a_node_from_bst
 #include<bits/stdc++.h>
 using namespace std;
 class node{
@@ -89,4 +89,5 @@ level_order_travresal(root);
 //case-03
 root=Delete(root,15);
 level_order_travresal(root);
+
 }
